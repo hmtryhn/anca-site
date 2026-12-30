@@ -1,2 +1,3 @@
+# Preview build: every page carries a noindex tag, crawling stays open so it can be read.
 User-agent: *
 Disallow:
